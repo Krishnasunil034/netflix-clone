@@ -1,0 +1,107 @@
+body {background-color:black}
+.logo {
+  height: 100px;
+  width: auto;
+}
+
+.hero {
+  min-height: 100vh;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("https://cdn.mos.cms.futurecdn.net/rDJegQJaCyGaYysj2g5XWY.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.form-control:focus {
+  background-color: transparent;
+  color: white;
+}
+
+.form-control::placeholder {
+  color: white;
+}
+
+/* bigger logo only on larger screens */
+@media (min-width: 768px) {
+  .logo {
+    height: 180px;
+  }
+}
+
+.curve{
+   position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 50px;
+        border-top-left-radius: 50% 100%;
+        border-top-right-radius: 50% 100%;
+        border-top: 4px solid #e50914;
+        background: linear-gradient(to bottom, #2a1b4b, #000);
+}
+
+.card4 {
+  background: linear-gradient(
+    135deg,
+    #1f1f2e,
+    #2b2b45,
+    #3a3a5c
+  );
+  color: white;
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.08);
+  transition: all 0.3s ease;
+}
+
+.card4:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.15);
+}
+
+body { background: #000; }
+
+.faq-item {
+  background: #2d2d2d;
+  color: #fff;
+}
+
+.faq-item summary {
+  list-style: none;            /* hide default arrow (Firefox) */
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  font-size: 1.5rem;
+  border-bottom: 1px solid #000;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;               /* hide default arrow (Chrome/Safari) */
+}
+
+/* the + icon, drawn with CSS */
+.faq-item summary::after {
+  content: "+";
+  font-size: 2.5rem;
+  line-height: 1;
+  transition: transform 0.3s ease;
+}
+
+/* rotate + into X when open */
+.faq-item[open] summary::after {
+  transform: rotate(45deg);
+}
+
+.faq-answer {
+  padding: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.faq-answer p:last-child {
+  margin-bottom: 0;
+}
